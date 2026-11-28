@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VEDA - Learn Your Way</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h2>VEDA</h2>
+        <p>Learn • Explore • Understand</p>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Learning Made Simple and Fun!</h1>
+
+            <p>
+                Explore any topic through stories, animations,
+                explanations and interactive learning.
+            </p>
+
+           
+<div class="learning-box">
+    <input
+        type="text"
+        id="topic"
+        placeholder="What would you like to learn today?"
+    >
+
+    <select id="language">
+        <option value="English">English</option>
+        <option value="Hindi">Hindi</option>
+        <option value="Marathi">Marathi</option>
+    </select>
+
+    <select id="level">
+        <option value="Beginner">Beginner</option>
+        <option value="School">School</option>
+        <option value="College">College</option>
+        <option value="Advanced">Advanced</option>
+    </select>
+
+    <select id="learningStyle">
+        <option value="All Together">All Together</option>
+        <option value="Theory">Theory</option>
+        <option value="Simple Explanation">Simple Explanation</option>
+        <option value="Story and Animation">Story and Animation</option>
+    </select>
+
+    <button id="startBtn">Start Learning</button>
+</div>
+
+<p class="note">
+    Your curiosity is the beginning of learning.
+</p>
+
+</section>
+
+<section id="learningWorkspace" class="workspace" hidden>
+    <h2 id="workspaceTitle">Your Learning Journey</h2>
+
+    <p id="workspaceDetails"></p>
+
+    <div class="learning-sections">
+
+        <div class="learning-card">
+            <h3>📖 Theory</h3>
+            <p>Detailed notes and important concepts will appear here.</p>
+        </div>
+
+        <div class="learning-card">
+            <h3>💡 Simple Explanation</h3>
+            <p>Understand the topic through easy language and examples.</p>
+        </div>
+
+        <div class="learning-card">
+            <h3>🎬 Story & Animation</h3>
+            <p>Explore the topic through characters, stories and animated diagrams.</p>
+        </div>
+
+        <div class="learning-card">
+            <h3>🧠 Quiz</h3>
+            <p>Test your understanding with interactive questions.</p>
+        </div>
+
+    </div>
+
+</section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 VEDA | Learn in Your Own Way</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
